@@ -1,0 +1,9 @@
+{"reference": "the follow up email to a supplier that got a reply the same day (example)",
+ "note": "Invented numbers to show the format. Replace every number and source with your own.",
+ "measures": {
+   "words": {"better": "lower", "max_ratio": 1.3, "source": "the reply came to a short email; allow 30 percent longer"},
+   "sentences_before_the_ask": {"better": "lower", "tolerance": 1, "source": "the winner asks in its second sentence"},
+   "questions_asked": {"better": "lower", "tolerance": 0, "source": "one clear question in the winner"},
+   "links": {"better": "lower", "tolerance": 1, "source": "the winner had none; one is fine"}
+ },
+ "judged": ["first line says why I am writing", "the ask is one thing the reader can answer quickly"]}

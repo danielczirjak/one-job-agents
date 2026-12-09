@@ -1,0 +1,27 @@
+One Job Agents: licence for the guide
+
+Copyright (c) 2026 Daniel Czirjak
+
+The guide text (the chapters in guide/) and the PDF One-Job-Agents.pdf are
+licensed under the Creative Commons Attribution 4.0 International License
+(CC BY 4.0).
+
+In short: you may share and adapt them, for any purpose, commercial use
+included, as long as you give appropriate credit, link to the licence, and
+say if you made changes. You may not suggest that the author endorses you or
+your use.
+
+Suggested credit: "One Job Agents" by Daniel Czirjak, licensed under CC BY 4.0.
+
+Summary:    https://creativecommons.org/licenses/by/4.0/
+Legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+The legal code is the licence; the lines above only summarise it. The guide
+is provided as is, with no warranty of any kind.
+
+The starter files and scripts (starter-files/) are not covered by this
+licence. They are under the MIT License in LICENSE.
+
+Claude and Claude Code are trademarks of Anthropic. This licence grants no
+rights in anyone's trademarks, and the guide is not affiliated with or
+endorsed by Anthropic.

@@ -1,0 +1,8 @@
+{"action": "send_email",
+ "from": "my main address",
+ "to": ["supplier@example.com"],
+ "cc": [],
+ "subject": "Order 1042: new delivery date?",
+ "body": "Hello Sam,\n\nOrder 1042 has not arrived yet. Could you tell me the new delivery date?\n\nThank you,\nAlex",
+ "attachments": [],
+ "send_at": "as soon as approved"}

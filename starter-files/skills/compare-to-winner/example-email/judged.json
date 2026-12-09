@@ -1,0 +1,2 @@
+{"first line says why I am writing": {"result": "fail", "note": "the winner opens with the order number; ours opens with a greeting and background"},
+ "the ask is one thing the reader can answer quickly": {"result": "pass", "note": "both ask for one date"}}
